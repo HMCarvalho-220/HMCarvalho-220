@@ -1,64 +1,33 @@
-# Olá, eu sou o Hugo Macedo 👋
+# Hi, I'm Hugo Macedo de Carvalho
 
-**Fullstack Developer & Software Engineering Student @ PUC Minas** | **Foco em Engenharia de Dados, Automação & IA**
+I'm a Software Engineering student at PUC Minas in Belo Horizonte, Brazil. I expect to graduate in June 2028. I'm studying **data engineering with Python and SQL** and building backend applications with Java and TypeScript.
 
-Desenvolvedor com mais de 2 anos de experiência prática construindo APIs REST, pipelines de CI/CD, automação de testes e fluxos inteligentes de dados. Atuo na interseção entre **Engenharia de Software (Java/Spring Boot, TypeScript, React/Next.js)** e **Engenharia de Dados & IA (Python, SQL, Automação de Processos, BI e Algoritmos de Recomendação)**.
+I'm open to internships and junior roles in data engineering, software development, and automation, including remote work from Brazil.
 
-- 💼 **Experiência Profissional:** Atualmente atuando com **Fullstack & Automação de Dados na Prefeitura de Belo Horizonte (DECAP/ASPE)**, projetando fluxos automatizados de validação de dados e dashboards analíticos no Looker. Anteriormente, atuei por 2 anos como **Desenvolvedor Java na TopDown Sistemas**, focando em otimização de queries SQL complexas, automação de testes (JUnit/Mockito) e pipelines de CI/CD no Azure DevOps.
-- 🧠 **IA, Dados & Algoritmos:** Experiência acadêmica e prática em mineração de dados, pipelines em Python, algoritmos baseados em grafos e arquiteturas modernas assistidas por IA.
-- 🌎 **Idiomas:** Português (Nativo) | Inglês (Avançado/Fluente) | Espanhol (Intermediário).
+[LinkedIn](https://www.linkedin.com/in/hugo-macedo-carvalho/) · [Email](mailto:hm.carvalho2002@gmail.com)
 
----
+## Selected projects
 
-### 🛠️ Stack Tecnológica
+### Alexandria · Unified game library
 
-**Engenharia de Dados, IA & Automação**
-<p align="left">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoft-sql-server&logoColor=white" alt="SQL Server" />
-  <img src="https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
-  <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
-  <img src="https://img.shields.io/badge/Looker-4285F4?style=for-the-badge&logo=looker&logoColor=white" alt="Looker" />
-  <img src="https://img.shields.io/badge/Google_Apps_Script-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Google Apps Script" />
-</p>
+For our capstone project at PUC Minas, a teammate and I built a desktop app that brings game libraries together. I implemented the Steam, Epic Games, and IGDB integrations. We shared work on the React and Electron interface, the NestJS backend, and the PostgreSQL database.
 
-**Backend, Qualidade & DevOps**
-<p align="left">
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white" alt="Spring Boot" />
-  <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white" alt="C#" />
-  <img src="https://img.shields.io/badge/JUnit5-25A162?style=for-the-badge&logo=junit5&logoColor=white" alt="JUnit" />
-  <img src="https://img.shields.io/badge/Azure_DevOps-0078D7?style=for-the-badge&logo=azure-devops&logoColor=white" alt="Azure DevOps" />
-  <img src="https://img.shields.io/badge/Docker-2CA5E0?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-</p>
+### [WeBook](https://github.com/arthurcuri/webook-tis2) · Library management
 
-**Frontend & Mobile**
-<p align="left">
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
-  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter" />
-</p>
+I implemented checks for book availability and duplicate returns. I also built two REST endpoints to report late returns and on-time return rates using Java, Spring Boot, Spring Data JPA, and MySQL.
 
----
+### [CozinhaConecta](https://github.com/Gabriel-Tabatinga/Cozinha-conecta) · Restaurant order management
 
-### 🚀 Projetos em Destaque (Arquitetura, Dados & Fullstack)
+I built the table checkout screen in React, Next.js, and TypeScript. The screen only allows checkout when at least one completed order is still unpaid. I also contributed to the REST API built with Java, Spring Boot, and MongoDB.
 
-- 🎮 **Alexandria (Plataforma Unificada & Recomendação em Grafos):** Sistema desktop e backend (TypeScript & Python) que consome múltiplas APIs externas para consolidação de bibliotecas de jogos em lote, painéis analíticos de consumo e um **motor algorítmico inteligente baseado em grafos** para recomendações personalizadas.
-- 🍽️ **Restaurant Order Management Platform:** Aplicação web e mobile (React, Flutter, Java/Spring Boot e MongoDB) para automação do fluxo de pedidos entre salão e cozinha em tempo real via APIs REST.
-- 📊 **Data Mining & Python Pipelines (DSMD):** Experimentos práticos de preparação de dados, análise exploratória e modelagem preditiva em Python.
+## Experience
 
----
+**Technology Intern · City of Belo Horizonte**  
+June 2026 – Present
 
-### 📫 Contato & Redes
+I review documents and track records in Google Sheets. I used Google Apps Script to automate email reminders for deadlines and built dashboards in Looker Studio.
 
-<p align="left">
-  <a href="https://www.linkedin.com/in/hugo-macedo-de-carvalho-0b896b181/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:hm.carvalho2002@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-</p>
+**Intern · TopDown Sistemas**  
+October 2021 – October 2023 · Remote
+
+I ran automated Java tests with JUnit and Mockito, used existing CI/CD pipelines in Azure DevOps, and queried SQL Server and Oracle to validate data. I also wrote an onboarding guide and helped new interns get started.
